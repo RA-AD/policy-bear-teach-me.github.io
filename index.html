@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy & Developer Rights – Bear Teach Me - دبدوب يعلمني</title>
+    <!-- Google Font (Cairo – supports Arabic & Latin) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f9fafc;
+            font-family: 'Cairo', 'Segoe UI', sans-serif;
+            padding: 2rem 1rem;
+            color: #1e1e2a;
+            display: flex;
+            justify-content: center;
+        }
+
+        .page {
+            max-width: 820px;
+            width: 100%;
+            background-color: #ffffff;
+            border-radius: 32px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04), 0 8px 16px rgba(0, 0, 0, 0.02);
+            padding: 2.2rem 2.5rem;
+        }
+
+        @media (max-width: 600px) {
+            .page {
+                padding: 1.5rem 1.2rem;
+            }
+        }
+
+        /* headings & text */
+        .title-large {
+            font-size: 1.7rem;
+            font-weight: 800;
+            line-height: 1.5;
+            color: #0b0b1a;
+        }
+
+        .title-large span {
+            color: #d32f2f;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #0b0b1a;
+            margin-top: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title i {
+            color: #d32f2f;
+            font-style: normal;
+        }
+
+        .sub-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1a1a2e;
+            margin-top: 1.2rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .body-text {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #3d3d4a;
+            margin-bottom: 0.4rem;
+        }
+
+        .body-text strong {
+            color: #d32f2f;
+            font-weight: 700;
+        }
+
+        .grey-muted {
+            color: #6b6b7a;
+            font-size: 0.95rem;
+        }
+
+        .divider {
+            border: none;
+            border-top: 1.5px solid #e9e9f0;
+            margin: 1.8rem 0 1.5rem 0;
+        }
+
+        .email-link {
+            color: #d32f2f;
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 1.5px dashed rgba(211, 47, 47, 0.25);
+            transition: 0.15s;
+        }
+
+        .email-link:hover {
+            border-bottom-color: #d32f2f;
+            color: #b71c1c;
+        }
+
+        .flex-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            gap: 0.25rem 0.5rem;
+            margin-top: 0.2rem;
+        }
+
+        .footer-thanks {
+            background: #f5f6fc;
+            border-radius: 18px;
+            padding: 1.2rem 1.8rem;
+            margin-top: 1.8rem;
+            border-right: 4px solid #d32f2f;
+        }
+
+        .footer-thanks .body-text {
+            margin-bottom: 0.1rem;
+        }
+
+        .dev-section {
+            margin-top: 2.8rem;
+            border-top: 2px solid #eef0f5;
+            padding-top: 1.8rem;
+        }
+
+        .dev-highlight {
+            background: #fafafa;
+            padding: 0.8rem 1.5rem;
+            border-radius: 18px;
+            border-right: 4px solid #0b0b1a;
+        }
+
+        .rich-highlight {
+            font-weight: 700;
+            color: #d32f2f;
+        }
+
+        hr {
+            border: none;
+            border-top: 1.5px solid #e0e2ea;
+            margin: 1.2rem 0;
+        }
+
+        /* developer badge & button */
+        .dev-badge {
+            display: inline-block;
+            background: #1e1e2a;
+            color: white;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 0.3px;
+            margin: 0.5rem 0 0.2rem 0;
+        }
+
+        .dev-badge span {
+            color: #ffb3b3;
+        }
+
+        .btn-github {
+            display: inline-block;
+            background: #0b0b1a;
+            color: white;
+            font-weight: 700;
+            padding: 0.7rem 2.2rem;
+            border-radius: 60px;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: 0.2s;
+            border: 1px solid #2a2a3e;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.02);
+            margin-top: 1rem;
+        }
+
+        .btn-github:hover {
+            background: #d32f2f;
+            border-color: #d32f2f;
+            color: white;
+            box-shadow: 0 8px 16px rgba(211, 47, 47, 0.15);
+            transform: scale(1.01);
+        }
+
+        .btn-github i {
+            margin-left: 0.5rem;
+        }
+
+        .center-btn {
+            display: flex;
+            justify-content: flex-start;
+            margin: 0.8rem 0 0.2rem 0;
+        }
+
+        .inline-code {
+            background: #f0f0f5;
+            padding: 0.1rem 0.6rem;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #1e1e2a;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+
+        <!-- ========== PRIVACY POLICY (English) ========== -->
+        <div>
+            <div class="title-large">
+                Privacy Policy – <span>دبدوب يعلمني</span>
+            </div>
+            <div style="margin-top: 0.5rem;">
+                <span class="body-text">Welcome to </span><span class="rich-highlight">دبدوب يعلمني</span><span class="body-text">. We value your trust and are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your personal information when you use the app. Please read this policy carefully to understand our data practices.</span>
+            </div>
+            <div class="grey-muted" style="margin-top: 0.3rem;">Last updated: June 20, 2026</div>
+            <hr class="divider">
+
+            <!-- 1- Information we collect -->
+            <div class="section-title">● Information We Collect ●</div>
+
+            <div class="sub-title">1- Learning Progress</div>
+            <div class="body-text">We keep progress data inside the app to show achievements and continue from where you left off.</div>
+
+            <div class="sub-title">2- Usage Data</div>
+            <div class="body-text">We collect information about interactions with content to improve the learning experience.</div>
+
+            <div class="sub-title">3- Information Sharing</div>
+            <div class="body-text">We do not sell, rent, or share your personal information with third parties for marketing or any other purposes.</div>
+            <div class="body-text" style="margin-right: 0.8rem;">We may share information with service providers who work on our behalf to operate the app, provided they agree to keep the information confidential.</div>
+            <div class="body-text" style="margin-right: 0.8rem;">For legal reasons, we may disclose your information if required by law or if we believe such disclosure is necessary to protect our rights or the safety of users.</div>
+
+            <div class="sub-title">4- Information Security</div>
+            <div class="body-text">We use reasonable technical and administrative security measures to protect your information from unauthorized access, alteration, disclosure, or destruction. However, no internet transmission is 100% secure.</div>
+
+            <div class="sub-title">5- How We Use Information</div>
+            <div class="body-text"><span class="rich-highlight">Personalize experience:</span> We use progress data to deliver content appropriate for the child's level.</div>
+
+            <!-- External services -->
+            <div class="section-title" style="margin-top: 2rem;">● External Services – Firebase ●</div>
+
+            <div class="sub-title">1- Firebase Firestore (Database)</div>
+            <div class="body-text">Store app data and information needed to send notifications to users.</div>
+
+            <div class="sub-title">2- Firebase Cloud Messaging (Push Notifications)</div>
+            <div class="body-text">We use this service to send notifications to users.</div>
+
+            <!-- App permissions -->
+            <div class="section-title" style="margin-top: 2rem;">● App Permissions ●</div>
+
+            <div class="sub-title">1- Storage</div>
+            <div class="body-text">Access to local storage to save user progress locally on the device.</div>
+
+            <div class="sub-title">2- Audio</div>
+            <div class="body-text">Speaker for interactive audio activities only.</div>
+
+            <div class="sub-title">3- Notifications</div>
+            <div class="body-text">We need notification permission so you stay informed about updates and important notifications we send from time to time.</div>
+
+            <div class="sub-title">4- Internet & Network</div>
+            <div class="body-text">We need network connection for notifications to reach the app and for Firebase services.</div>
+
+            <!-- Third-party ads -->
+            <div class="section-title" style="margin-top: 2rem;">● Third-Party Ads ●</div>
+            <div class="body-text">No ads – our app is completely ad-free.</div>
+            <div class="body-text">No tracking – we do not use any tracking tools for advertising purposes.</div>
+
+            <!-- External links -->
+            <div class="section-title" style="margin-top: 2rem;">● External Links ●</div>
+            <div class="body-text">No links – the app does not contain any links to external websites.</div>
+            <div class="body-text">Safe content – all content is specially prepared for children and reviewed.</div>
+
+            <!-- Your rights -->
+            <div class="sub-title" style="margin-top: 1.5rem;">● Your Rights ●</div>
+            <div class="body-text">You have the right to access, correct, or delete your personal information we collect. If you wish to exercise these rights, please contact us at:</div>
+            <div class="flex-row">
+                <span class="body-text">Email: </span>
+                <a href="mailto:bearteachme@gmail.com" class="email-link">bearteachme@gmail.com</a>
+            </div>
+
+            <!-- Changes -->
+            <div class="sub-title" style="margin-top: 1.5rem;">● Changes to This Privacy Policy ●</div>
+            <div class="body-text">We may update this Privacy Policy from time to time. We will notify you of any material changes through the app or via email. We encourage you to review this policy periodically to stay informed about how we protect your information.</div>
+
+            <!-- Contact -->
+            <div class="sub-title" style="margin-top: 1.5rem;">● Contact Us ●</div>
+            <div class="body-text">If you have any questions or concerns about this Privacy Policy, please contact us at:</div>
+            <div class="flex-row">
+                <span class="body-text">Email: </span>
+                <a href="mailto:bearteachme@gmail.com" class="email-link">bearteachme@gmail.com</a>
+            </div>
+
+            <!-- closing -->
+            <div class="footer-thanks" style="margin-top: 2.2rem;">
+                <div class="body-text">– Thank you for using <span class="rich-highlight">دبدوب يعلمني</span>. We hope you find our services helpful and secure.</div>
+            </div>
+        </div>
+
+        <!-- ========== DEVELOPER RIGHTS (English) ========== -->
+        <div class="dev-section">
+            <div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.4rem;">
+                <span class="body-text" style="font-weight: 700;">We are the development team of –</span>
+                <span class="rich-highlight" style="font-size: 1.3rem; font-weight: 800;">دبدوب يعلمني</span>
+            </div>
+            <div class="body-text" style="margin-top: 0.2rem;">We are committed to providing a safe and reliable experience for all users. At the same time, we protect our rights as developers to ensure the app's continuity and improvement. This section outlines our rights and the principles we follow in managing the app.</div>
+            <div class="grey-muted" style="margin-top: 0.3rem;">Last updated: June 20, 2026</div>
+            <hr class="divider">
+
+            <div class="sub-title">1- Intellectual Property Rights</div>
+            <div class="body-text">All intellectual property rights related to the app, including design, source code, sounds, images, content, interfaces, and services, are owned by us. Copying, modifying, distributing, or exploiting any part of the app without prior written permission is prohibited.</div>
+
+            <div class="sub-title">2- Updates and Development</div>
+            <div class="body-text">We reserve the right to release new updates or modifications to improve performance or add new features. Some updates may require a review of privacy policies or terms of use.</div>
+
+            <div class="sub-title">3- Service Suspension</div>
+            <div class="body-text">In rare cases, we may permanently or temporarily suspend the app or some of its services due to technical, legal, or quality improvement reasons. We will make every effort to notify users in advance in such cases.</div>
+
+            <div class="sub-title">4- Data Protection</div>
+            <div class="body-text">While we are committed to protecting user data and privacy, we reserve the right to use aggregated (non-personal) data for analytical purposes or to develop new services.</div>
+
+            <div class="sub-title">5- Compliance with Laws</div>
+            <div class="body-text">We comply with all local and international laws and regulations regarding data protection and intellectual property rights.</div>
+
+            <div class="sub-title">6- Communication with Users</div>
+            <div class="body-text">We reserve the right to communicate with users via the app or email to send important notices or service updates.</div>
+
+            <hr class="divider">
+
+            <div class="dev-highlight">
+                <div class="body-text" style="font-weight: 600;">– Thank you for your understanding and support. We always aim to provide the best possible experience while safeguarding our rights as developers to ensure the app's continuity and growth.</div>
+                <div class="body-text" style="margin-top: 0.4rem;">– If you need any adjustments or additions, feel free to let me know.</div>
+                <div class="flex-row" style="margin-top: 0.2rem;">
+                    <span class="body-text" style="font-weight: 600;">Email: </span>
+                    <a href="mailto:bearteachme@gmail.com" class="email-link">bearteachme@gmail.com</a>
+                </div>
+            </div>
+
+            <!-- Developer credit + programming & development -->
+            <div style="margin-top: 1.8rem;">
+                <div class="dev-badge">
+                    🧸 <span>Programming & Development</span> · Raad Mohammed
+                </div>
+                <div class="center-btn">
+                    <a href="https://ra-ad.github.io" target="_blank" class="btn-github">
+                        🔗 Visit our page
+                    </a>
+                </div>
+                <div class="body-text" style="margin-top: 0.5rem; font-size: 0.9rem; color: #5f5f72;">
+                    * Click the button to go to the official project page.
+                </div>
+            </div>
+
+            <div style="height: 1rem;"></div>
+        </div>
+
+        <!-- end -->
+    </div>
+</body>
+</html>
